@@ -68,7 +68,7 @@ releases:
     namespace: monitoring
     createNamespace: false
     chart: prometheus-community/kube-prometheus-stack
-    version: 94.4.2
+    version: 94.5.0
     disableValidation: true
     needs:
       - monitoring/prometheus-crds
