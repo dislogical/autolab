@@ -60,7 +60,7 @@ releases:
     chart: prometheus-community/prometheus-operator-crds
     namespace: monitoring
     createNamespace: false
-    version: "33.0.2"
+    version: "34.0.0"
     needs:
       - kube-system/monitoring-namespace
 
