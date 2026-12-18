@@ -264,7 +264,7 @@ releases:
     namespace: rook-ceph
     createNamespace: false
     chart: ceph-csi-operator/ceph-csi-drivers
-    version: v1.1.0
+    version: 1.1.1
     needs:
       - rook-ceph/rook-ceph
     values:
